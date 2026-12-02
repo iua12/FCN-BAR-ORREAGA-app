@@ -203,7 +203,9 @@
    "estado": "programado",
    "goles_favor": null,
    "goles_contra": null,
-   "arbitros": [],
+   "arbitros": [
+    "A19 Fernando Mauleon"
+   ],
    "url": "https://www.fs5navarra.es/tournaments/143/matches/16840",
    "direccion": "Paseo de la Paz s/n, 31600-Burlada"
   },
@@ -448,5 +450,5 @@
    "direccion": ""
   }
  ],
- "actualizado": "2026-11-28T15:35:37Z"
+ "actualizado": "2026-12-02T02:41:13Z"
 }
