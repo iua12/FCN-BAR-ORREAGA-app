@@ -200,9 +200,9 @@
    "rival": "Oxidaos",
    "campo_id": 22,
    "lugar": "Colegio Hilarión Eslava",
-   "estado": "programado",
-   "goles_favor": null,
-   "goles_contra": null,
+   "estado": "jugado",
+   "goles_favor": 4,
+   "goles_contra": 4,
    "arbitros": [
     "A19 Fernando Mauleon"
    ],
@@ -450,5 +450,5 @@
    "direccion": ""
   }
  ],
- "actualizado": "2026-12-02T02:41:13Z"
+ "actualizado": "2026-12-13T21:44:05Z"
 }
